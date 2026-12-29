@@ -3,7 +3,8 @@
 
 A equação apresentada foi resolvida numericamente pela função solve_ivp do scipy, o intervalo de integração adotado foram os primeiros 10s de queda e o passo máximo de integração adotado foi um centésimo do período de integração. Como se trata de um problema de condições iniciais de 2° ordem, é necessário fornecer duas condições iniciais do sistema, sua posição e velocidade iniciais, considera-se que a partícula parte da origem do sistema de coordenadas com velocidade nula.
 
-**Gráfico 1:** Solução numérica e analítica
+**Gráfico 1:** Solução numérica e analítica  
+
 ![Gráfico de queda livre](quedaLivre_small.png)
 
 A solução dessa equação pode ser dividida em 3 regimes:
